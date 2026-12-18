@@ -11,4 +11,4 @@ I'm a Computer Science student at Applied Science Private University and pursuin
 
 * **Email:** yaman.alrfai@gmail.com
 * **Codeforces:** yeah.man
-* **GitHub:** yaman-alrifai
+* **GitHub:** yamanalrfai
