@@ -1,14 +1,17 @@
-# Hi there, I'm Yaman Alrifai 👋
+# Hi, I'm Yaman Alrifai
 
-I'm a Computer Science student at Applied Science Private University and pursuing a Software Engineering Diploma at 42 Amman. I'm a Linux enthusiast deeply interested in system-level programming and competitive programming.
+Computer Science student at Applied Science Private University and software engineering student at 42 Amman. I use Linux daily and enjoy working across the stack—from backend APIs and full-stack web apps to low-level systems and competitive programming.
 
-## 💻 Tech Stack & Skills
+## Tech Stack
 
-* **Languages:** C, C++, Bash
-* **Core Concepts:** Data Structures, Competitive Programming
+- **Languages:** C, C++, C#, TypeScript, Python, SQL, Bash
+- **Web & Backend:** ASP.NET Core, Entity Framework Core, React, REST APIs
+- **Databases & Tools:** PostgreSQL, SQL Server, Linux, Docker, Git
+- **Interests:** Backend Engineering, Systems Programming, Algorithms & Competitive Programming
 
-## 📫 Get in Touch
+## Connect
 
-* **Email:** yaman.alrfai@gmail.com
-* **Codeforces:** yeah.man
-* **GitHub:** yamanalrfai
+- **Email:** [yaman.alrfai@gmail.com](mailto:yaman.alrfai@gmail.com)
+- **LinkedIn:** [linkedin.com/in/yaman-alrifai](https://www.linkedin.com/in/yaman-alrifai/)
+- **Codeforces:** [YEAH.MAN](https://codeforces.com/profile/YEAH.MAN)
+- **ICPC:** [ICPC Profile](https://icpc.global/ICPCID/SQTW4VNN70PV)
